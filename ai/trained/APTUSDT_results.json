@@ -1,0 +1,564 @@
+{
+  "xgboost": {
+    "accuracy": 0.7124,
+    "precision": 0.6509,
+    "recall": 0.6861,
+    "f1": 0.6681,
+    "total_predictions": 6533,
+    "positive_rate": 0.4219,
+    "per_fold": [
+      {
+        "fold": 0,
+        "acc": 0.6997549019607843,
+        "prec": 0.6532951289398281,
+        "rec": 0.6477272727272727,
+        "f1": 0.6504992867332382,
+        "train_size": 3264,
+        "test_size": 1632
+      },
+      {
+        "fold": 1,
+        "acc": 0.6991421568627451,
+        "prec": 0.6346433770014556,
+        "rec": 0.6449704142011834,
+        "f1": 0.6397652237710931,
+        "train_size": 4896,
+        "test_size": 1632
+      },
+      {
+        "fold": 2,
+        "acc": 0.7236519607843137,
+        "prec": 0.6653645833333334,
+        "rec": 0.724822695035461,
+        "f1": 0.6938221317040054,
+        "train_size": 6528,
+        "test_size": 1632
+      },
+      {
+        "fold": 3,
+        "acc": 0.7261029411764706,
+        "prec": 0.6484687083888149,
+        "rec": 0.7268656716417911,
+        "f1": 0.685432793807178,
+        "train_size": 8160,
+        "test_size": 1632
+      },
+      {
+        "fold": 4,
+        "acc": 1.0,
+        "prec": 1.0,
+        "rec": 1.0,
+        "f1": 1.0,
+        "train_size": 9792,
+        "test_size": 5
+      }
+    ],
+    "confidence_thresholds": {
+      "0.5": {
+        "accuracy": 0.7124,
+        "count": 6533,
+        "pct_of_total": 100.0
+      },
+      "0.55": {
+        "accuracy": 0.7493,
+        "count": 5548,
+        "pct_of_total": 84.9
+      },
+      "0.6": {
+        "accuracy": 0.7856,
+        "count": 4623,
+        "pct_of_total": 70.8
+      },
+      "0.65": {
+        "accuracy": 0.822,
+        "count": 3810,
+        "pct_of_total": 58.3
+      },
+      "0.7": {
+        "accuracy": 0.8591,
+        "count": 3115,
+        "pct_of_total": 47.7
+      },
+      "0.75": {
+        "accuracy": 0.8999,
+        "count": 2517,
+        "pct_of_total": 38.5
+      },
+      "0.8": {
+        "accuracy": 0.9309,
+        "count": 1969,
+        "pct_of_total": 30.1
+      }
+    },
+    "calibration": {
+      "0.40-0.50": {
+        "predicted_prob": 0.45,
+        "actual_win_rate": 0.4052,
+        "count": 1002
+      },
+      "0.50-0.55": {
+        "predicted_prob": 0.53,
+        "actual_win_rate": 0.4239,
+        "count": 493
+      },
+      "0.55-0.60": {
+        "predicted_prob": 0.57,
+        "actual_win_rate": 0.5229,
+        "count": 415
+      },
+      "0.60-0.65": {
+        "predicted_prob": 0.62,
+        "actual_win_rate": 0.5288,
+        "count": 365
+      },
+      "0.65-0.70": {
+        "predicted_prob": 0.68,
+        "actual_win_rate": 0.5929,
+        "count": 280
+      },
+      "0.70-0.80": {
+        "predicted_prob": 0.75,
+        "actual_win_rate": 0.6611,
+        "count": 475
+      },
+      "0.80-1.00": {
+        "predicted_prob": 0.9,
+        "actual_win_rate": 0.9031,
+        "count": 877
+      }
+    },
+    "train_time": 10.8
+  },
+  "lightgbm": {
+    "accuracy": 0.7098,
+    "precision": 0.6528,
+    "recall": 0.6665,
+    "f1": 0.6596,
+    "total_predictions": 6533,
+    "positive_rate": 0.4219,
+    "per_fold": [
+      {
+        "fold": 0,
+        "acc": 0.6917892156862745,
+        "prec": 0.6502242152466368,
+        "rec": 0.6178977272727273,
+        "f1": 0.6336489439184269,
+        "train_size": 3264,
+        "test_size": 1632
+      },
+      {
+        "fold": 1,
+        "acc": 0.7015931372549019,
+        "prec": 0.64,
+        "rec": 0.6390532544378699,
+        "f1": 0.6395262768319763,
+        "train_size": 4896,
+        "test_size": 1632
+      },
+      {
+        "fold": 2,
+        "acc": 0.7156862745098039,
+        "prec": 0.6591809775429326,
+        "rec": 0.7078014184397163,
+        "f1": 0.6826265389876881,
+        "train_size": 6528,
+        "test_size": 1632
+      },
+      {
+        "fold": 3,
+        "acc": 0.7291666666666666,
+        "prec": 0.6601123595505618,
+        "rec": 0.7014925373134329,
+        "f1": 0.6801736613603473,
+        "train_size": 8160,
+        "test_size": 1632
+      },
+      {
+        "fold": 4,
+        "acc": 1.0,
+        "prec": 1.0,
+        "rec": 1.0,
+        "f1": 1.0,
+        "train_size": 9792,
+        "test_size": 5
+      }
+    ],
+    "confidence_thresholds": {
+      "0.5": {
+        "accuracy": 0.7098,
+        "count": 6533,
+        "pct_of_total": 100.0
+      },
+      "0.55": {
+        "accuracy": 0.7307,
+        "count": 5878,
+        "pct_of_total": 90.0
+      },
+      "0.6": {
+        "accuracy": 0.7506,
+        "count": 5264,
+        "pct_of_total": 80.6
+      },
+      "0.65": {
+        "accuracy": 0.7749,
+        "count": 4655,
+        "pct_of_total": 71.3
+      },
+      "0.7": {
+        "accuracy": 0.7978,
+        "count": 4075,
+        "pct_of_total": 62.4
+      },
+      "0.75": {
+        "accuracy": 0.8258,
+        "count": 3501,
+        "pct_of_total": 53.6
+      },
+      "0.8": {
+        "accuracy": 0.8492,
+        "count": 3010,
+        "pct_of_total": 46.1
+      }
+    },
+    "calibration": {
+      "0.40-0.50": {
+        "predicted_prob": 0.45,
+        "actual_win_rate": 0.3994,
+        "count": 696
+      },
+      "0.50-0.55": {
+        "predicted_prob": 0.53,
+        "actual_win_rate": 0.4598,
+        "count": 311
+      },
+      "0.55-0.60": {
+        "predicted_prob": 0.57,
+        "actual_win_rate": 0.4771,
+        "count": 262
+      },
+      "0.60-0.65": {
+        "predicted_prob": 0.62,
+        "actual_win_rate": 0.4968,
+        "count": 310
+      },
+      "0.65-0.70": {
+        "predicted_prob": 0.68,
+        "actual_win_rate": 0.5693,
+        "count": 267
+      },
+      "0.70-0.80": {
+        "predicted_prob": 0.75,
+        "actual_win_rate": 0.5933,
+        "count": 418
+      },
+      "0.80-1.00": {
+        "predicted_prob": 0.9,
+        "actual_win_rate": 0.8146,
+        "count": 1246
+      }
+    },
+    "train_time": 7.3
+  },
+  "random_forest": {
+    "accuracy": 0.7009,
+    "precision": 0.658,
+    "recall": 0.606,
+    "f1": 0.6309,
+    "total_predictions": 6533,
+    "positive_rate": 0.4219,
+    "per_fold": [
+      {
+        "fold": 0,
+        "acc": 0.6936274509803921,
+        "prec": 0.6666666666666666,
+        "rec": 0.5795454545454546,
+        "f1": 0.6200607902735562,
+        "train_size": 3264,
+        "test_size": 1632
+      },
+      {
+        "fold": 1,
+        "acc": 0.6807598039215687,
+        "prec": 0.624,
+        "rec": 0.5769230769230769,
+        "f1": 0.5995388162951576,
+        "train_size": 4896,
+        "test_size": 1632
+      },
+      {
+        "fold": 2,
+        "acc": 0.7058823529411765,
+        "prec": 0.6707132018209409,
+        "rec": 0.6269503546099291,
+        "f1": 0.6480938416422287,
+        "train_size": 6528,
+        "test_size": 1632
+      },
+      {
+        "fold": 3,
+        "acc": 0.7230392156862745,
+        "prec": 0.6703125,
+        "rec": 0.6402985074626866,
+        "f1": 0.6549618320610687,
+        "train_size": 8160,
+        "test_size": 1632
+      },
+      {
+        "fold": 4,
+        "acc": 0.8,
+        "prec": 0.5,
+        "rec": 1.0,
+        "f1": 0.6666666666666666,
+        "train_size": 9792,
+        "test_size": 5
+      }
+    ],
+    "confidence_thresholds": {
+      "0.5": {
+        "accuracy": 0.7009,
+        "count": 6533,
+        "pct_of_total": 100.0
+      },
+      "0.55": {
+        "accuracy": 0.7602,
+        "count": 4675,
+        "pct_of_total": 71.6
+      },
+      "0.6": {
+        "accuracy": 0.8316,
+        "count": 3093,
+        "pct_of_total": 47.3
+      },
+      "0.65": {
+        "accuracy": 0.9048,
+        "count": 1932,
+        "pct_of_total": 29.6
+      },
+      "0.7": {
+        "accuracy": 0.9593,
+        "count": 1203,
+        "pct_of_total": 18.4
+      },
+      "0.75": {
+        "accuracy": 0.986,
+        "count": 712,
+        "pct_of_total": 10.9
+      },
+      "0.8": {
+        "accuracy": 0.9869,
+        "count": 382,
+        "pct_of_total": 5.8
+      }
+    },
+    "calibration": {
+      "0.40-0.50": {
+        "predicted_prob": 0.45,
+        "actual_win_rate": 0.3763,
+        "count": 2073
+      },
+      "0.50-0.55": {
+        "predicted_prob": 0.53,
+        "actual_win_rate": 0.4976,
+        "count": 830
+      },
+      "0.55-0.60": {
+        "predicted_prob": 0.57,
+        "actual_win_rate": 0.5605,
+        "count": 537
+      },
+      "0.60-0.65": {
+        "predicted_prob": 0.62,
+        "actual_win_rate": 0.6575,
+        "count": 365
+      },
+      "0.65-0.70": {
+        "predicted_prob": 0.68,
+        "actual_win_rate": 0.7821,
+        "count": 280
+      },
+      "0.70-0.80": {
+        "predicted_prob": 0.75,
+        "actual_win_rate": 0.9288,
+        "count": 351
+      },
+      "0.80-1.00": {
+        "predicted_prob": 0.9,
+        "actual_win_rate": 0.9771,
+        "count": 175
+      }
+    },
+    "train_time": 14.0
+  },
+  "gradient_boosting": {
+    "accuracy": 0.711,
+    "precision": 0.6569,
+    "recall": 0.6593,
+    "f1": 0.6581,
+    "total_predictions": 6533,
+    "positive_rate": 0.4219,
+    "per_fold": [
+      {
+        "fold": 0,
+        "acc": 0.6868872549019608,
+        "prec": 0.6482334869431644,
+        "rec": 0.5994318181818182,
+        "f1": 0.6228782287822878,
+        "train_size": 3264,
+        "test_size": 1632
+      },
+      {
+        "fold": 1,
+        "acc": 0.7052696078431373,
+        "prec": 0.6511627906976745,
+        "rec": 0.621301775147929,
+        "f1": 0.6358819076457229,
+        "train_size": 4896,
+        "test_size": 1632
+      },
+      {
+        "fold": 2,
+        "acc": 0.7150735294117647,
+        "prec": 0.65748031496063,
+        "rec": 0.7106382978723405,
+        "f1": 0.6830265848670757,
+        "train_size": 6528,
+        "test_size": 1632
+      },
+      {
+        "fold": 3,
+        "acc": 0.7359068627450981,
+        "prec": 0.669024045261669,
+        "rec": 0.7059701492537314,
+        "f1": 0.6870007262164125,
+        "train_size": 8160,
+        "test_size": 1632
+      },
+      {
+        "fold": 4,
+        "acc": 1.0,
+        "prec": 1.0,
+        "rec": 1.0,
+        "f1": 1.0,
+        "train_size": 9792,
+        "test_size": 5
+      }
+    ],
+    "confidence_thresholds": {
+      "0.5": {
+        "accuracy": 0.711,
+        "count": 6533,
+        "pct_of_total": 100.0
+      },
+      "0.55": {
+        "accuracy": 0.7418,
+        "count": 5647,
+        "pct_of_total": 86.4
+      },
+      "0.6": {
+        "accuracy": 0.7706,
+        "count": 4844,
+        "pct_of_total": 74.1
+      },
+      "0.65": {
+        "accuracy": 0.8066,
+        "count": 4096,
+        "pct_of_total": 62.7
+      },
+      "0.7": {
+        "accuracy": 0.8402,
+        "count": 3372,
+        "pct_of_total": 51.6
+      },
+      "0.75": {
+        "accuracy": 0.8761,
+        "count": 2744,
+        "pct_of_total": 42.0
+      },
+      "0.8": {
+        "accuracy": 0.91,
+        "count": 2178,
+        "pct_of_total": 33.3
+      }
+    },
+    "calibration": {
+      "0.40-0.50": {
+        "predicted_prob": 0.45,
+        "actual_win_rate": 0.4026,
+        "count": 909
+      },
+      "0.50-0.55": {
+        "predicted_prob": 0.53,
+        "actual_win_rate": 0.4408,
+        "count": 422
+      },
+      "0.55-0.60": {
+        "predicted_prob": 0.57,
+        "actual_win_rate": 0.5112,
+        "count": 358
+      },
+      "0.60-0.65": {
+        "predicted_prob": 0.62,
+        "actual_win_rate": 0.5031,
+        "count": 320
+      },
+      "0.65-0.70": {
+        "predicted_prob": 0.68,
+        "actual_win_rate": 0.6162,
+        "count": 284
+      },
+      "0.70-0.80": {
+        "predicted_prob": 0.75,
+        "actual_win_rate": 0.6406,
+        "count": 473
+      },
+      "0.80-1.00": {
+        "predicted_prob": 0.9,
+        "actual_win_rate": 0.89,
+        "count": 909
+      }
+    },
+    "train_time": 338.2
+  },
+  "ensemble_weights": {
+    "xgboost": 0.2514,
+    "lightgbm": 0.2504,
+    "random_forest": 0.2473,
+    "gradient_boosting": 0.2509
+  },
+  "ensemble": {
+    "accuracy": 0.9878,
+    "high_conf_accuracy": 0.9988,
+    "very_high_conf_accuracy": 1.0,
+    "high_conf_count": 1726,
+    "very_high_conf_count": 1220,
+    "test_size": 1960
+  },
+  "top_features": {
+    "mtf_4h_ret_1": 0.0434,
+    "mtf_4h_ret_3": 0.0378,
+    "stoch_oversold": 0.0264,
+    "dist_sma_5": 0.0167,
+    "dist_sma_20": 0.0165,
+    "cci_signal": 0.015,
+    "mtf_4h_dist_sma20": 0.0142,
+    "ret_1": 0.0139,
+    "ret_2": 0.013,
+    "ret_3": 0.0124,
+    "bb_pct": 0.0122,
+    "dist_sma_25": 0.0118,
+    "is_green": 0.0114,
+    "dist_ema_21": 0.0113,
+    "dist_ema_12": 0.0108,
+    "dist_ema_5": 0.0103,
+    "price_above_sma50": 0.01,
+    "sma50_above_200": 0.0097,
+    "dist_ema_9": 0.0088,
+    "dist_sma_14": 0.0087
+  },
+  "symbol": "APTUSDT",
+  "trained_at": "2026-03-06T03:52:41.251765",
+  "data_rows": 9797,
+  "feature_count": 132,
+  "horizon": 3,
+  "threshold": 0.002
+}

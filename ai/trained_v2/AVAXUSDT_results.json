@@ -1,0 +1,76 @@
+{
+    "symbol": "AVAXUSDT",
+    "version": "v2",
+    "trained_at": "2026-03-09T22:06:49.117098",
+    "method": "triple_barrier_2:1_RR",
+    "n_samples": 2251,
+    "n_features": 67,
+    "pos_rate": 0.2822791427077888,
+    "walkforward": {
+        "avg_accuracy": 0.6213333333333333,
+        "avg_auc": 0.5152914387597282,
+        "folds": [
+            {
+                "fold": 0,
+                "acc": 0.5386666666666666,
+                "auc": 0.4296623794212219,
+                "n_train": 1113,
+                "n_test": 375
+            },
+            {
+                "fold": 1,
+                "acc": 0.704,
+                "auc": 0.5659120163549634,
+                "n_train": 1488,
+                "n_test": 375
+            },
+            {
+                "fold": 2,
+                "acc": 0.6213333333333333,
+                "auc": 0.5502999205029991,
+                "n_train": 1863,
+                "n_test": 375
+            }
+        ]
+    },
+    "validation": {
+        "accuracy": 0.7662721893491125,
+        "auc": 0.5996285616538781
+    },
+    "calibration": {},
+    "top_features": {
+        "rsi_14": 0.034673,
+        "di_minus": 0.025155,
+        "autocorr_1": 0.023781,
+        "dist_high_100": 0.022875,
+        "confluence_score": 0.022873,
+        "zscore_50": 0.022709,
+        "dist_sma_50": 0.022601,
+        "dist_sma_100": 0.020996,
+        "dist_high_20": 0.020684,
+        "range_pos_20": 0.020527,
+        "momentum_quality": 0.020253,
+        "exhaustion_index": 0.020248,
+        "dist_high_50": 0.020057,
+        "atr_21": 0.019742,
+        "sma20_slope": 0.019168,
+        "dist_sma_200": 0.018776,
+        "return_skew": 0.018605,
+        "adx_14": 0.01845,
+        "range_pos_100": 0.018145,
+        "dist_sma_20": 0.017934,
+        "macd_hist_slope": 0.017739,
+        "dow_sin": 0.017722,
+        "sma50_slope": 0.017664,
+        "stoch_k": 0.017505,
+        "stoch_d": 0.017458
+    },
+    "meta_learner": true,
+    "meta_weights": [
+        0.16615603236439075,
+        -0.19609112895984987,
+        0.11695485178606248,
+        0.11390985833023173
+    ],
+    "notes": "Labels forced to 2:1 R:R via triple barrier. Only win/loss trades used (neutral dropped)."
+}

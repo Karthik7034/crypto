@@ -1,0 +1,60 @@
+Active: 9 / Total: 20
+
+============================================================
+  APTUSDT: STRONG_SELL | Conf: 84.0%
+  Grade: B+ | Strength: 88.0
+  Signal Type: trend-following
+  Trade Duration: 1h – 4h
+  Funding: -4.9e-05 (neutral)
+  OI: 1h=0.41% 4h=0.24%
+  Orderbook: ratio=1.271 pressure=moderate_buy bid_wall=False ask_wall=False
+  L/S: 49.1% / 50.9% (balanced)
+  Whale Activity: False
+  Structure: unknown (BOS: none)
+  Reasons (4):
+    - 🔴 Smart money selling pressure
+    - 🔴 4H trend misaligned (bearish)
+    - 🔴 Bearish Fair Value Gap above price
+    - 📊 Funding rate: -0.0049% (neutral)
+  Warnings (0):
+
+============================================================
+  ATOMUSDT: SELL | Conf: 57.0%
+  Grade: C | Strength: 50.0
+  Signal Type: counter-trend
+  Trade Duration: 1h – 4h
+  Funding: -0.000264 (slightly_short)
+  OI: 1h=0.07% 4h=-0.19%
+  Orderbook: ratio=1.127 pressure=neutral bid_wall=False ask_wall=False
+  L/S: 48.6% / 51.4% (balanced)
+  Whale Activity: True
+  Structure: uptrend (BOS: none)
+  Reasons (5):
+    - 🔴 Smart money selling pressure
+    - 🔴 4H trend misaligned (bearish)
+    - 📊 Funding rate: -0.0264% (slightly_short)
+    - 🐳 Whale activity detected (5 large trades)
+    - 🟢 Market structure: uptrend (BOS: none)
+  Warnings (2):
+    - ⚠️ Models disagree (std=0.21) — lower conviction
+    - ⚠️ Counter-trend signal — higher risk, tighter stops recommended
+
+============================================================
+  AVAXUSDT: SELL | Conf: 80.0%
+  Grade: C+ | Strength: 78.0
+  Signal Type: counter-trend
+  Trade Duration: 1h – 4h
+  Funding: 0.0001 (neutral)
+  OI: 1h=-0.41% 4h=0.62%
+  Orderbook: ratio=1.271 pressure=moderate_buy bid_wall=True ask_wall=True
+  L/S: 67.5% / 32.5% (longs)
+  Whale Activity: False
+  Structure: contracting (BOS: bullish)
+  Reasons (4):
+    - 🔴 4H trend misaligned (bearish)
+    - 📊 Funding rate: 0.0100% (neutral)
+    - 🔴 Ask wall detected — strong resistance above
+    - 🟡 Market structure: contracting (BOS: bullish)
+  Warnings (2):
+    - ⚠️ Longs are crowded (L/S ratio: 2.08)
+    - ⚠️ Counter-trend signal — higher risk, tighter stops recommended

@@ -1,0 +1,99 @@
+{
+  "xgboost": {
+    "accuracy": 0.7155,
+    "precision": 0.4,
+    "recall": 0.0041,
+    "f1": 0.0081,
+    "log_loss": 0.5846,
+    "high_conf_accuracy": 0.7699,
+    "very_high_conf_accuracy": 0.8841,
+    "train_time": 2.76,
+    "total_predictions": 1712,
+    "high_conf_predictions": 1043
+  },
+  "lightgbm": {
+    "accuracy": 0.7161,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "log_loss": 0.5896,
+    "high_conf_accuracy": 0.7285,
+    "very_high_conf_accuracy": 0.9381,
+    "train_time": 3.95,
+    "total_predictions": 1712,
+    "high_conf_predictions": 1477
+  },
+  "random_forest": {
+    "accuracy": 0.6034,
+    "precision": 0.3708,
+    "recall": 0.57,
+    "f1": 0.4493,
+    "log_loss": 0.6536,
+    "high_conf_accuracy": 0.6609,
+    "very_high_conf_accuracy": 0.8333,
+    "train_time": 3.96,
+    "total_predictions": 1712,
+    "high_conf_predictions": 988
+  },
+  "gradient_boosting": {
+    "accuracy": 0.5432,
+    "precision": 0.3455,
+    "recall": 0.6811,
+    "f1": 0.4584,
+    "log_loss": 1.0188,
+    "high_conf_accuracy": 0.5499,
+    "very_high_conf_accuracy": 0.5212,
+    "train_time": 164.27,
+    "total_predictions": 1712,
+    "high_conf_predictions": 1353
+  },
+  "logistic_regression": {
+    "accuracy": 0.7132,
+    "precision": 0.451,
+    "recall": 0.0473,
+    "f1": 0.0857,
+    "log_loss": 0.598,
+    "high_conf_accuracy": 0.7331,
+    "very_high_conf_accuracy": 0.7514,
+    "train_time": 0.12,
+    "total_predictions": 1712,
+    "high_conf_predictions": 1480
+  },
+  "ensemble": {
+    "accuracy": 0.6624,
+    "precision": 0.3878,
+    "recall": 0.3272,
+    "f1": 0.3549,
+    "log_loss": 0.598,
+    "high_conf_accuracy": 0.798,
+    "very_high_conf_accuracy": 0.8588,
+    "train_time": 0,
+    "total_predictions": 1712,
+    "high_conf_predictions": 802
+  },
+  "weighted_ensemble": {
+    "accuracy": 0.6822,
+    "precision": 0.3885,
+    "recall": 0.2078,
+    "f1": 0.2708,
+    "log_loss": 0.5918,
+    "high_conf_accuracy": 0.799,
+    "very_high_conf_accuracy": 0.8595,
+    "train_time": 0,
+    "total_predictions": 1712,
+    "high_conf_predictions": 831
+  },
+  "weights": {
+    "xgboost": 0.21738469951996112,
+    "lightgbm": 0.21756699276903446,
+    "random_forest": 0.18332624415142496,
+    "gradient_boosting": 0.1650361548277329,
+    "logistic_regression": 0.21668590873184662
+  },
+  "symbol": "BTCUSDT",
+  "trained_at": "2026-03-04T13:14:46.749395",
+  "interval": "1h",
+  "horizon": 3,
+  "threshold": 0.003,
+  "history_days": 365
+}

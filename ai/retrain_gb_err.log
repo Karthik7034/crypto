@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Karthik\OneDrive\Desktop\crypto\ai\retrain_gb.py", line 129, in <module>
+    ok = retrain_gb(coin)
+  File "C:\Users\Karthik\OneDrive\Desktop\crypto\ai\retrain_gb.py", line 49, in retrain_gb
+    df = fetch_latest(symbol, '1h', lookback_days=60)
+  File "C:\Users\Karthik\OneDrive\Desktop\crypto\ai\data.py", line 129, in fetch_latest
+    last_ms = int(last_ts.timestamp() * 1000)
+                  ~~~~~~~~~~~~~~~~~^^
+  File "pandas/_libs/tslibs/nattype.pyx", line 54, in pandas._libs.tslibs.nattype._make_error_func.f
+ValueError: NaTType does not support timestamp

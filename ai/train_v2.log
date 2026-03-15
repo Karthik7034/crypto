@@ -1,0 +1,461 @@
+
+=======================================================
+NexusAI v2 Training — Triple Barrier + Stacking
+=======================================================
+Coins: 20
+Method: Triple Barrier (2:1 R:R forced into labels)
+Validation: Purged Walk-Forward CV (5 folds, 12-candle embargo)
+Output: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained_v2
+
+[SKIP] BTCUSDT already trained
+[SKIP] ETHUSDT already trained
+[SKIP] SOLUSDT already trained
+[SKIP] BNBUSDT already trained
+[SKIP] XRPUSDT already trained
+
+=======================================================
+Training v2: DOGEUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2287 (long wins: 634, short wins: 1653)
+  Neutral (time barrier): 376 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 77 / 106 kept
+  Features after correlation removal: 64
+  Selected features: 64
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.585 auc=0.476 [train=1131, test=381]
+    Fold 2: acc=0.675 auc=0.523 [train=1512, test=381]
+    Fold 3: acc=0.685 auc=0.593 [train=1893, test=381]
+
+  Walk-forward avg: acc=0.648 auc=0.531
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.771 | Weights: [ 0.37651328 -0.02199126  0.15789734  0.09500825]
+  Calibrating probabilities...
+  Validation: acc=0.756 auc=0.588
+  Calibration buckets:
+
+  ✅ DONE in 50.2s
+  Walk-forward acc: 64.8% | Validation acc: 75.6%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: ADAUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2299 (long wins: 649, short wins: 1650)
+  Neutral (time barrier): 364 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 78 / 106 kept
+  Features after correlation removal: 66
+  Selected features: 66
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.543 auc=0.461 [train=1137, test=383]
+    Fold 2: acc=0.671 auc=0.636 [train=1520, test=383]
+    Fold 3: acc=0.614 auc=0.511 [train=1903, test=383]
+
+  Walk-forward avg: acc=0.609 auc=0.536
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.750 | Weights: [ 0.24650042 -0.03666971  0.37685176  0.0557891 ]
+  Calibrating probabilities...
+  Validation: acc=0.730 auc=0.532
+  Calibration buckets:
+
+  ✅ DONE in 51.9s
+  Walk-forward acc: 60.9% | Validation acc: 73.0%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: AVAXUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2251 (long wins: 619, short wins: 1632)
+  Neutral (time barrier): 412 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 81 / 106 kept
+  Features after correlation removal: 67
+  Selected features: 67
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.539 auc=0.430 [train=1113, test=375]
+    Fold 2: acc=0.704 auc=0.566 [train=1488, test=375]
+    Fold 3: acc=0.621 auc=0.550 [train=1863, test=375]
+
+  Walk-forward avg: acc=0.621 auc=0.515
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.770 | Weights: [ 0.16615603 -0.19609113  0.11695485  0.11390986]
+  Calibrating probabilities...
+  Validation: acc=0.766 auc=0.600
+  Calibration buckets:
+
+  ✅ DONE in 53.7s
+  Walk-forward acc: 62.1% | Validation acc: 76.6%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: DOTUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2313 (long wins: 651, short wins: 1662)
+  Neutral (time barrier): 350 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 80 / 106 kept
+  Features after correlation removal: 66
+  Selected features: 66
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.608 auc=0.575 [train=1143, test=385]
+    Fold 2: acc=0.678 auc=0.655 [train=1528, test=385]
+    Fold 3: acc=0.561 auc=0.569 [train=1913, test=385]
+
+  Walk-forward avg: acc=0.616 auc=0.599
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.743 | Weights: [ 0.86943488 -0.38290116  0.92716052  0.23712166]
+  Calibrating probabilities...
+  Validation: acc=0.700 auc=0.611
+  Calibration buckets:
+
+  ✅ DONE in 49.0s
+  Walk-forward acc: 61.6% | Validation acc: 70.0%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: LINKUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2238 (long wins: 634, short wins: 1604)
+  Neutral (time barrier): 425 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 76 / 106 kept
+  Features after correlation removal: 63
+  Selected features: 63
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.507 auc=0.413 [train=1107, test=373]
+    Fold 2: acc=0.702 auc=0.583 [train=1480, test=373]
+    Fold 3: acc=0.603 auc=0.482 [train=1853, test=373]
+
+  Walk-forward avg: acc=0.604 auc=0.493
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.757 | Weights: [ 0.44303461 -0.10477556  0.058889   -0.24204629]
+  Calibrating probabilities...
+  Validation: acc=0.717 auc=0.525
+  Calibration buckets:
+
+  ✅ DONE in 49.3s
+  Walk-forward acc: 60.4% | Validation acc: 71.7%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: MATICUSDT
+=======================================================
+  ERROR MATICUSDT: NaTType does not support timestamp
+
+=======================================================
+Training v2: UNIUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2287 (long wins: 594, short wins: 1693)
+  Neutral (time barrier): 376 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 78 / 106 kept
+  Features after correlation removal: 65
+  Selected features: 65
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.703 auc=0.496 [train=1131, test=381]
+    Fold 2: acc=0.661 auc=0.550 [train=1512, test=381]
+    Fold 3: acc=0.664 auc=0.505 [train=1893, test=381]
+
+  Walk-forward avg: acc=0.676 auc=0.517
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.753 | Weights: [ 0.20333078 -0.22555512  0.10512098  0.14269606]
+  Calibrating probabilities...
+  Validation: acc=0.715 auc=0.484
+  Calibration buckets:
+
+  ✅ DONE in 50.1s
+  Walk-forward acc: 67.6% | Validation acc: 71.5%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: ATOMUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2294 (long wins: 706, short wins: 1588)
+  Neutral (time barrier): 369 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 77 / 106 kept
+  Features after correlation removal: 61
+  Selected features: 61
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.602 auc=0.543 [train=1134, test=382]
+    Fold 2: acc=0.552 auc=0.530 [train=1516, test=382]
+    Fold 3: acc=0.579 auc=0.588 [train=1898, test=382]
+
+  Walk-forward avg: acc=0.578 auc=0.554
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.716 | Weights: [ 0.53144552 -0.16715122  0.615868   -0.07748966]
+  Calibrating probabilities...
+  Validation: acc=0.774 auc=0.573
+  Calibration buckets:
+
+  ✅ DONE in 47.6s
+  Walk-forward acc: 57.8% | Validation acc: 77.4%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: NEARUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2322 (long wins: 658, short wins: 1664)
+  Neutral (time barrier): 341 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 77 / 106 kept
+  Features after correlation removal: 64
+  Selected features: 64
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.519 auc=0.385 [train=1149, test=387]
+    Fold 2: acc=0.649 auc=0.488 [train=1536, test=387]
+    Fold 3: acc=0.576 auc=0.433 [train=1923, test=387]
+
+  Walk-forward avg: acc=0.581 auc=0.436
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.748 | Weights: [-0.00802056 -0.40521729 -0.02868879 -0.31896044]
+  Calibrating probabilities...
+  Validation: acc=0.716 auc=0.511
+  Calibration buckets:
+
+  ✅ DONE in 48.4s
+  Walk-forward acc: 58.1% | Validation acc: 71.6%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: LTCUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2200 (long wins: 579, short wins: 1621)
+  Neutral (time barrier): 463 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 80 / 106 kept
+  Features after correlation removal: 67
+  Selected features: 67
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.607 auc=0.572 [train=1086, test=366]
+    Fold 2: acc=0.697 auc=0.579 [train=1452, test=366]
+    Fold 3: acc=0.699 auc=0.477 [train=1818, test=366]
+
+  Walk-forward avg: acc=0.668 auc=0.543
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.768 | Weights: [0.23159631 0.04377163 0.07108033 0.22338344]
+  Calibrating probabilities...
+  Validation: acc=0.742 auc=0.542
+  Calibration buckets:
+
+  ✅ DONE in 47.8s
+  Walk-forward acc: 66.8% | Validation acc: 74.2%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: APTUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2305 (long wins: 618, short wins: 1687)
+  Neutral (time barrier): 358 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 81 / 106 kept
+  Features after correlation removal: 63
+  Selected features: 63
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.609 auc=0.502 [train=1140, test=384]
+    Fold 2: acc=0.685 auc=0.581 [train=1524, test=384]
+    Fold 3: acc=0.583 auc=0.461 [train=1908, test=384]
+
+  Walk-forward avg: acc=0.626 auc=0.515
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.758 | Weights: [ 0.25583025 -0.03597665  0.13124569 -0.03790442]
+  Calibrating probabilities...
+  Validation: acc=0.685 auc=0.466
+  Calibration buckets:
+
+  ✅ DONE in 53.1s
+  Walk-forward acc: 62.6% | Validation acc: 68.5%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: ARBUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2334 (long wins: 682, short wins: 1652)
+  Neutral (time barrier): 329 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 78 / 106 kept
+  Features after correlation removal: 64
+  Selected features: 64
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.409 auc=0.414 [train=1155, test=389]
+    Fold 2: acc=0.625 auc=0.471 [train=1544, test=389]
+    Fold 3: acc=0.509 auc=0.355 [train=1933, test=389]
+
+  Walk-forward avg: acc=0.514 auc=0.413
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.750 | Weights: [-0.00656285 -0.718079   -0.00829016 -0.2938925 ]
+  Calibrating probabilities...
+  Validation: acc=0.687 auc=0.619
+  Calibration buckets:
+
+  ✅ DONE in 52.3s
+  Walk-forward acc: 51.4% | Validation acc: 68.7%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: OPUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2303 (long wins: 660, short wins: 1643)
+  Neutral (time barrier): 360 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 81 / 106 kept
+  Features after correlation removal: 67
+  Selected features: 67
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.619 auc=0.588 [train=1137, test=383]
+    Fold 2: acc=0.614 auc=0.604 [train=1520, test=383]
+    Fold 3: acc=0.587 auc=0.523 [train=1903, test=383]
+
+  Walk-forward avg: acc=0.607 auc=0.572
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.748 | Weights: [0.48826781 0.12905411 0.47175769 0.03536074]
+  Calibrating probabilities...
+  Validation: acc=0.679 auc=0.514
+  Calibration buckets:
+
+  ✅ DONE in 50.2s
+  Walk-forward acc: 60.7% | Validation acc: 67.9%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: INJUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2344 (long wins: 642, short wins: 1702)
+  Neutral (time barrier): 319 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 79 / 106 kept
+  Features after correlation removal: 67
+  Selected features: 67
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.487 auc=0.391 [train=1158, test=390]
+    Fold 2: acc=0.692 auc=0.649 [train=1548, test=390]
+    Fold 3: acc=0.656 auc=0.560 [train=1938, test=390]
+
+  Walk-forward avg: acc=0.612 auc=0.533
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.762 | Weights: [ 0.5277765   0.03037004  0.07256659 -0.00057151]
+  Calibrating probabilities...
+  Validation: acc=0.770 auc=0.581
+  Calibration buckets:
+
+  ✅ DONE in 51.1s
+  Walk-forward acc: 61.2% | Validation acc: 77.0%
+  Saved 4 models + meta-learner
+
+=======================================================
+Training v2: SUIUSDT
+=======================================================
+  Raw rows: 2874
+  After features: 2675 rows
+  Computing Triple Barrier labels (2:1 R:R forced)...
+  Labeled samples: 2308 (long wins: 652, short wins: 1656)
+  Neutral (time barrier): 355 dropped
+  Raw features: 106
+  Running feature selection...
+  Features by importance: 79 / 106 kept
+  Features after correlation removal: 67
+  Selected features: 67
+  Running purged walk-forward CV...
+  Folds: 3
+    Fold 1: acc=0.495 auc=0.448 [train=1140, test=384]
+    Fold 2: acc=0.633 auc=0.522 [train=1524, test=384]
+    Fold 3: acc=0.547 auc=0.496 [train=1908, test=384]
+
+  Walk-forward avg: acc=0.558 auc=0.489
+  Training final models on full dataset...
+  Training meta-learner on OOF predictions...
+  Meta-learner acc: 0.769 | Weights: [ 0.26208623 -0.38418957  0.08129899 -0.03749068]
+  Calibrating probabilities...
+  Validation: acc=0.703 auc=0.466
+  Calibration buckets:
+
+  ✅ DONE in 50.9s
+  Walk-forward acc: 55.8% | Validation acc: 70.3%
+  Saved 4 models + meta-learner
+
+=======================================================
+COMPLETE: 19/20 trained successfully
+Failed: ['MATICUSDT']
+Models saved to: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained_v2
+
+Next: Run predict_v2.py to test, then update server.py to use v2
+=======================================================

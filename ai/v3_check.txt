@@ -1,0 +1,87 @@
+Total: 20 | Active: 2
+
+============================================================
+  DOTUSDT: STRONG_SELL | Conf: 95%
+  Grade: B+ | Quality Score: 70.2/100
+  Signal Type: range-trade
+  Trade Duration: 1h - 4h
+
+  [META-MODEL]
+  Success Probability: 74.6%
+  Trade Rejected: False
+
+  [LIQUIDITY TARGETS]
+  Above: $1.5115
+  Below: $1.5105
+  POC: $1.501579
+  Primary: downside
+
+  [SMART STOP-LOSS]
+  Structure: $1.55039
+  ATR: $1.525126
+  Liquidity: $1.515738
+  Chosen: liquidity
+  Final SL: $1.55039
+
+  [VOLATILITY FORECAST]
+  1h: 0.93% | 4h: 1.86% | 24h: 4.556%
+  Too Low (chop): False
+
+  [WHALE]
+  Activity: True
+  Behavior: exit_liquidity
+
+  [REASONING (7)]
+    - 📊 Funding rate: -0.0149% (slightly_short)
+    - 🔴 Ask wall detected — strong resistance above
+    - 🐳 Whale exit liquidity detected (7 large trades)
+    - 🟡 Market structure: contracting (BOS: none)
+    - 💧 Liquidity above: $1.5115 | Below: $1.5105
+    - 🟢 Meta-model success probability: 75%
+    - 📈 Vol forecast: 4h=1.86% 24h=4.56%
+
+  [WARNINGS (1)]
+    - ⚠️ Market ranging — signals may whipsaw
+
+============================================================
+  NEARUSDT: STRONG_SELL | Conf: 86.0%
+  Grade: B+ | Quality Score: 70.2/100
+  Signal Type: trend-following
+  Trade Duration: 1h - 4h
+
+  [META-MODEL]
+  Success Probability: 82.6%
+  Trade Rejected: False
+
+  [LIQUIDITY TARGETS]
+  Above: $1.3325
+  Below: $1.331
+  POC: $1.321342
+  Primary: downside
+
+  [SMART STOP-LOSS]
+  Structure: $1.4229
+  ATR: $1.354287
+  Liquidity: $1.339186
+  Chosen: liquidity
+  Final SL: $1.4229
+
+  [VOLATILITY FORECAST]
+  1h: 1.169% | 4h: 2.338% | 24h: 5.727%
+  Too Low (chop): False
+
+  [WHALE]
+  Activity: True
+  Behavior: accumulation
+
+  [REASONING (8)]
+    - 🔴 Bearish Fair Value Gap above price
+    - 📊 Funding rate: -0.0064% (neutral)
+    - 🔴 OI rising +1.51% — possible short buildup
+    - 🐳 Whale accumulation detected (4 large trades)
+    - 🟡 Market structure: contracting (BOS: bullish)
+    - 💧 Liquidity above: $1.3325 | Below: $1.3310
+    - 🟢 Meta-model success probability: 83%
+    - 📈 Vol forecast: 4h=2.34% 24h=5.73%
+
+  [WARNINGS (0)]

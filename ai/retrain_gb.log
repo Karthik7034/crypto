@@ -1,0 +1,190 @@
+
+==================================================
+GRADIENT BOOSTING RETRAIN (fix WeightedGBClassifier)
+==================================================
+Coins: 20
+Expected time: ~2 hours
+
+
+========================================
+Retraining GB: BTCUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 34.3%
+  Training WeightedGBClassifier...
+  Done in 7.8s | Holdout accuracy: 59.51%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\BTCUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: ETHUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 36.0%
+  Training WeightedGBClassifier...
+  Done in 8.4s | Holdout accuracy: 59.51%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\ETHUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: SOLUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 38.6%
+  Training WeightedGBClassifier...
+  Done in 8.6s | Holdout accuracy: 50.61%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\SOLUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: BNBUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 37.5%
+  Training WeightedGBClassifier...
+  Done in 8.4s | Holdout accuracy: 59.92%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\BNBUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: XRPUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 36.3%
+  Training WeightedGBClassifier...
+  Done in 8.4s | Holdout accuracy: 59.11%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\XRPUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: DOGEUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 35.6%
+  Training WeightedGBClassifier...
+  Done in 8.8s | Holdout accuracy: 64.37%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\DOGEUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: ADAUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 36.2%
+  Training WeightedGBClassifier...
+  Done in 8.7s | Holdout accuracy: 58.70%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\ADAUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: AVAXUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 37.3%
+  Training WeightedGBClassifier...
+  Done in 8.0s | Holdout accuracy: 59.11%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\AVAXUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: DOTUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 38.1%
+  Training WeightedGBClassifier...
+  Done in 8.4s | Holdout accuracy: 60.73%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\DOTUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: LINKUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 37.7%
+  Training WeightedGBClassifier...
+  Done in 8.2s | Holdout accuracy: 53.85%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\LINKUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: MATICUSDT
+========================================
+  Feature count: 124
+  ERROR for MATICUSDT: NaTType does not support timestamp
+
+========================================
+Retraining GB: UNIUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 38.7%
+  Training WeightedGBClassifier...
+  Done in 7.9s | Holdout accuracy: 57.09%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\UNIUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: ATOMUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 39.4%
+  Training WeightedGBClassifier...
+  Done in 7.8s | Holdout accuracy: 53.85%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\ATOMUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: NEARUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 39.1%
+  Training WeightedGBClassifier...
+  Done in 7.9s | Holdout accuracy: 55.47%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\NEARUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: LTCUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 39.2%
+  Training WeightedGBClassifier...
+  Done in 7.9s | Holdout accuracy: 59.51%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\LTCUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: APTUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 39.2%
+  Training WeightedGBClassifier...
+  Done in 7.8s | Holdout accuracy: 51.01%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\APTUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: ARBUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 38.9%
+  Training WeightedGBClassifier...
+  Done in 7.9s | Holdout accuracy: 53.44%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\ARBUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: OPUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 40.3%
+  Training WeightedGBClassifier...
+  Done in 7.9s | Holdout accuracy: 55.87%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\OPUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: INJUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 38.6%
+  Training WeightedGBClassifier...
+  Done in 7.8s | Holdout accuracy: 56.28%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\INJUSDT_gradient_boosting.joblib
+
+========================================
+Retraining GB: SUIUSDT
+========================================
+  Feature count: 132
+  Rows: 1232 | Positive rate: 36.6%
+  Training WeightedGBClassifier...
+  Done in 7.8s | Holdout accuracy: 57.49%
+  Saved: C:\Users\Karthik\OneDrive\Desktop\crypto\ai\trained\SUIUSDT_gradient_boosting.joblib
+
+==================================================
+DONE: 19/20 succeeded
+Failed: ['MATICUSDT']
+Restart server to load new models.
+==================================================

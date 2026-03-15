@@ -1,0 +1,76 @@
+{
+    "symbol": "UNIUSDT",
+    "version": "v2",
+    "trained_at": "2026-03-09T22:09:17.580408",
+    "method": "triple_barrier_2:1_RR",
+    "n_samples": 2287,
+    "n_features": 65,
+    "pos_rate": 0.2552753474009264,
+    "walkforward": {
+        "avg_accuracy": 0.6762904636920385,
+        "avg_auc": 0.5172167917215797,
+        "folds": [
+            {
+                "fold": 0,
+                "acc": 0.7034120734908137,
+                "auc": 0.49590163934426235,
+                "n_train": 1131,
+                "n_test": 381
+            },
+            {
+                "fold": 1,
+                "acc": 0.6614173228346457,
+                "auc": 0.5504964318957493,
+                "n_train": 1512,
+                "n_test": 381
+            },
+            {
+                "fold": 2,
+                "acc": 0.6640419947506562,
+                "auc": 0.5052523039247276,
+                "n_train": 1893,
+                "n_test": 381
+            }
+        ]
+    },
+    "validation": {
+        "accuracy": 0.7151162790697675,
+        "auc": 0.4835324373651899
+    },
+    "calibration": {},
+    "top_features": {
+        "macd": 0.030552,
+        "sma20_above_50": 0.027434,
+        "dist_high_50": 0.027207,
+        "efficiency_ratio": 0.026896,
+        "adx_14": 0.026814,
+        "sma50_above_200": 0.025686,
+        "cvd_slope_20": 0.025616,
+        "dist_high_20": 0.025389,
+        "range_pos_100": 0.025308,
+        "buy_pressure_ma": 0.025293,
+        "dist_ema_200": 0.024558,
+        "bb_pct": 0.023531,
+        "di_plus": 0.023443,
+        "choppiness": 0.02299,
+        "volatility_ratio": 0.022015,
+        "stoch_d": 0.02156,
+        "di_minus": 0.021451,
+        "ret_vol_10": 0.021385,
+        "dow_sin": 0.020989,
+        "return_skew": 0.020917,
+        "range_pos_50": 0.020698,
+        "dist_sma_100": 0.020692,
+        "range_pos_20": 0.02065,
+        "atr_7_pct": 0.020629,
+        "zscore_50": 0.020092
+    },
+    "meta_learner": true,
+    "meta_weights": [
+        0.20333077759766544,
+        -0.225555121079963,
+        0.10512098433760966,
+        0.1426960607470071
+    ],
+    "notes": "Labels forced to 2:1 R:R via triple barrier. Only win/loss trades used (neutral dropped)."
+}

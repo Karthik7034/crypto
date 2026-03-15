@@ -1,0 +1,338 @@
+{
+  "overall": {
+    "total_signals": 1927,
+    "decided": 1597,
+    "pending": 330,
+    "wins": 0,
+    "losses": 0,
+    "expired": 1597,
+    "win_rate": 0.0,
+    "avg_profit_r": 0.0,
+    "total_profit_r": 0.0,
+    "profit_factor": 0.0,
+    "sharpe_ratio": 0.0,
+    "max_drawdown_r": 0.0,
+    "expectancy_r": -1.0,
+    "best_win_streak": 0,
+    "worst_loss_streak": 0,
+    "recent_50_win_rate": 0.0,
+    "avg_time_to_outcome_h": 13.4,
+    "last_updated": "2026-03-15T17:36:04.749577"
+  },
+  "by_coin": {
+    "ETHUSDT": {
+      "total": 126,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 71.2
+    },
+    "DOGEUSDT": {
+      "total": 126,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 82.3
+    },
+    "BTCUSDT": {
+      "total": 126,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 83.0
+    },
+    "BNBUSDT": {
+      "total": 126,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 79.6
+    },
+    "AVAXUSDT": {
+      "total": 126,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 75.6
+    },
+    "OPUSDT": {
+      "total": 125,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 79.9
+    },
+    "NEARUSDT": {
+      "total": 125,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 68.9
+    },
+    "INJUSDT": {
+      "total": 125,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 74.6
+    },
+    "XRPUSDT": {
+      "total": 85,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 62.0
+    },
+    "SOLUSDT": {
+      "total": 85,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 64.0
+    },
+    "DOTUSDT": {
+      "total": 85,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 61.0
+    },
+    "ADAUSDT": {
+      "total": 85,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 76.0
+    },
+    "UNIUSDT": {
+      "total": 84,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 85.0
+    },
+    "SUIUSDT": {
+      "total": 84,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 69.0
+    },
+    "ARBUSDT": {
+      "total": 84,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0.0,
+      "avg_confidence": 78.0
+    }
+  },
+  "by_signal_type": [
+    {
+      "signal_type": "SELL",
+      "market_regime": "ranging",
+      "total": 84,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    },
+    {
+      "signal_type": "SELL",
+      "market_regime": "trending_down",
+      "total": 422,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    },
+    {
+      "signal_type": "SELL",
+      "market_regime": "trending_up",
+      "total": 125,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    },
+    {
+      "signal_type": "STRONG_SELL",
+      "market_regime": "ranging",
+      "total": 503,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    },
+    {
+      "signal_type": "STRONG_SELL",
+      "market_regime": "trending_down",
+      "total": 463,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    }
+  ],
+  "by_regime": {
+    "trending_down": {
+      "total": 885,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    },
+    "ranging": {
+      "total": 587,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    },
+    "trending_up": {
+      "total": 125,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    }
+  },
+  "confidence_calibration": [
+    {
+      "confidence_range": "60-70%",
+      "total": 508,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    },
+    {
+      "confidence_range": "70-80%",
+      "total": 548,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    },
+    {
+      "confidence_range": "80-100%",
+      "total": 541,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "avg_r": 0
+    }
+  ],
+  "learning_curve": [],
+  "drift_events": [],
+  "retrain_status": {
+    "retrain_needed": true,
+    "reasons": [
+      "No previous retrain found",
+      "New signals: 1597 outcomes since last train"
+    ]
+  },
+  "top_features": [
+    {
+      "feature": "alpha_flow",
+      "importance": 0.027546
+    },
+    {
+      "feature": "ret_20",
+      "importance": 0.027344
+    },
+    {
+      "feature": "bb_width",
+      "importance": 0.025826
+    },
+    {
+      "feature": "autocorr_1",
+      "importance": 0.025567
+    },
+    {
+      "feature": "dist_sma_20",
+      "importance": 0.025485
+    },
+    {
+      "feature": "rsi_14",
+      "importance": 0.025334
+    },
+    {
+      "feature": "atr_7_pct",
+      "importance": 0.024687
+    },
+    {
+      "feature": "dist_sma_50",
+      "importance": 0.024153
+    },
+    {
+      "feature": "macd",
+      "importance": 0.024137
+    },
+    {
+      "feature": "regime",
+      "importance": 0.023933
+    },
+    {
+      "feature": "ret_vol_10",
+      "importance": 0.023786
+    },
+    {
+      "feature": "sma20_above_50",
+      "importance": 0.023741
+    },
+    {
+      "feature": "range_pos_100",
+      "importance": 0.023673
+    },
+    {
+      "feature": "dist_ema_9",
+      "importance": 0.023603
+    },
+    {
+      "feature": "di_minus",
+      "importance": 0.023569
+    },
+    {
+      "feature": "rsi_21",
+      "importance": 0.023554
+    },
+    {
+      "feature": "dist_ema_21",
+      "importance": 0.023344
+    },
+    {
+      "feature": "cvd_slope_20",
+      "importance": 0.023239
+    },
+    {
+      "feature": "sma50_above_200",
+      "importance": 0.022814
+    },
+    {
+      "feature": "confluence_score",
+      "importance": 0.022777
+    }
+  ],
+  "optimal_thresholds": {
+    "status": "insufficient_data",
+    "min_signals": 30,
+    "current": 0
+  },
+  "system_version": "adaptive_v1",
+  "last_updated": "2026-03-15T17:36:05.368029"
+}

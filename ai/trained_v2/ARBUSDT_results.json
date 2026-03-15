@@ -1,0 +1,76 @@
+{
+    "symbol": "ARBUSDT",
+    "version": "v2",
+    "trained_at": "2026-03-09T22:13:26.790149",
+    "method": "triple_barrier_2:1_RR",
+    "n_samples": 2334,
+    "n_features": 64,
+    "pos_rate": 0.2884518406454866,
+    "walkforward": {
+        "avg_accuracy": 0.5141388174807199,
+        "avg_auc": 0.41320195074144356,
+        "folds": [
+            {
+                "fold": 0,
+                "acc": 0.4087403598971722,
+                "auc": 0.41376022880749985,
+                "n_train": 1155,
+                "n_test": 389
+            },
+            {
+                "fold": 1,
+                "acc": 0.6246786632390745,
+                "auc": 0.4709365325077399,
+                "n_train": 1544,
+                "n_test": 389
+            },
+            {
+                "fold": 2,
+                "acc": 0.5089974293059126,
+                "auc": 0.3549090909090909,
+                "n_train": 1933,
+                "n_test": 389
+            }
+        ]
+    },
+    "validation": {
+        "accuracy": 0.6866096866096866,
+        "auc": 0.6186721991701246
+    },
+    "calibration": {},
+    "top_features": {
+        "ret_20": 0.035303,
+        "mfi": 0.034384,
+        "di_minus": 0.033329,
+        "dist_high_20": 0.032577,
+        "autocorr_1": 0.029902,
+        "dow_sin": 0.029604,
+        "dist_sma_100": 0.029491,
+        "dist_high_100": 0.027927,
+        "atr_7_pct": 0.027854,
+        "ret_vol_10": 0.027328,
+        "adx_14": 0.027248,
+        "atr_21": 0.026087,
+        "stoch_d": 0.025853,
+        "dist_high_50": 0.024759,
+        "ret_vol_20": 0.024654,
+        "di_plus": 0.024316,
+        "return_skew": 0.023555,
+        "sma50_slope": 0.022861,
+        "vol_trend": 0.022061,
+        "dow_cos": 0.021651,
+        "dist_ema_200": 0.021372,
+        "sma20_slope": 0.021035,
+        "atr_7": 0.020617,
+        "volatility_ratio": 0.020546,
+        "rsi_14_sma": 0.020489
+    },
+    "meta_learner": true,
+    "meta_weights": [
+        -0.006562852915992102,
+        -0.7180790040575508,
+        -0.008290158406143132,
+        -0.29389249552653524
+    ],
+    "notes": "Labels forced to 2:1 R:R via triple barrier. Only win/loss trades used (neutral dropped)."
+}
